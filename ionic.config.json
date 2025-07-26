@@ -1,0 +1,7 @@
+{
+  "name": "Soundboard Kinderapp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
